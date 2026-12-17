@@ -4,7 +4,10 @@ import java.util.*;
 public class Main {
     public static void main(String[] args) {
 
-        String s = ")()())";
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter parentheses string:");
+        String s = sc.nextLine();
 
         ArrayList<Integer> st = new ArrayList<>();
 
@@ -33,6 +36,8 @@ public class Main {
             }
         }
 
-        System.out.println(max);
+        System.out.println("Longest valid parentheses length: " + max);
+
+        sc.close();
     }
 }
